@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Docker
+pgdata/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Alembic (keep migration scripts, ignore nothing here, but listed for awareness)
+# (no exclusion needed — migrations should be committed)
+
+# Logs
+*.log

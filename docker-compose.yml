@@ -1,0 +1,15 @@
+version: "3.9"
+services:
+  db:
+    image: ankane/pgvector:latest
+    restart: always
+    environment:
+      POSTGRES_USER: eteuser
+      POSTGRES_PASSWORD: etepassword
+      POSTGRES_DB: explain_this_error
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:
